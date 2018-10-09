@@ -1,3 +1,4 @@
- O sistema sera sobre Fotos onde o adiministrador ira poder publicar suas fotos , editar,excluir.O adiministrador ira ter seu propio template para poder adicionar fotos .
-No template do usuario seria possivel visualizar as fotos publicadas pelo Adiministrado , ira poder poder entra em contato con a fotografa para soliciar fotos de um evento espesifico, o usuario podera solicitar um dia para tirar suas propias fotos.
-As fotos no site seram classificadas por data ou por um evento importante, as fotos permaneceram no site por um tempo espesifico e o adiministrador podera editar esas fotos ou excluir quando ese tempo passar,
+ O sistema sera sobre Fotos onde o administrador ira poder publicar suas fotos , editar,excluir.O administrador ira ter seu propio template para poder adicionar fotos .
+No template do usuário seria possível visualizar as fotos publicadas pelo Administrado , ira poder poder entra em contato con a fotografa para solicitar fotos de um evento especifico, o usuário podeaa solicitar um dia para tirar suas propias fotos.
+As fotos no site serão classificadas por data ou por um evento importante, as fotos permaneceram no site por um tempo especifico e o administrador poderá editar as fotos ou excluir quando esse tempo passar.
+O usuário não poderá fazer registro na pagina apenas o administrador podra fazer o administrador se for necesserio ira poder adicionar outro adm na pagina para ajudar na parte administrativo da pagina 
