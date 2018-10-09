@@ -1,3 +1,3 @@
-# O sistema sera sobre Fotos onde o adiministrador ira poder publicar suas fotos , editar,excluir.O adiministrador ira ter seu propio template para poder adicionar fotos .
+ O sistema sera sobre Fotos onde o adiministrador ira poder publicar suas fotos , editar,excluir.O adiministrador ira ter seu propio template para poder adicionar fotos .
 No template do usuario seria possivel visualizar as fotos publicadas pelo Adiministrado , ira poder poder entra em contato con a fotografa para soliciar fotos de um evento espesifico, o usuario podera solicitar um dia para tirar suas propias fotos.
 As fotos no site seram classificadas por data ou por um evento importante, as fotos permaneceram no site por um tempo espesifico e o adiministrador podera editar esas fotos ou excluir quando ese tempo passar,
